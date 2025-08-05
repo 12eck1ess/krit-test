@@ -5,6 +5,8 @@ using Microsoft.VisualBasic;
 
 //test edited
 
+//eiei 2.0
+
 namespace Krit_Web_Application.Controllers
 {
     public class KritController : Controller
