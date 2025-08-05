@@ -3,6 +3,8 @@ using Krit_Web_Application.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.VisualBasic;
 
+//test edited
+
 namespace Krit_Web_Application.Controllers
 {
     public class KritController : Controller

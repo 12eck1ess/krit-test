@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Krit\\source\\repos\\Krit-Web_Application\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|c:\\users\\krit\\source\\repos\\krit-web_application\\krit-web_application\\controllers\\kritcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|solutionrelative:krit-web_application\\controllers\\kritcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|c:\\users\\krit\\source\\repos\\krit-web_application\\krit-web_application\\models\\krit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|solutionrelative:krit-web_application\\models\\krit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -17,10 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|c:\\users\\krit\\source\\repos\\krit-web_application\\krit-web_application\\views\\krit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|solutionrelative:krit-web_application\\views\\krit\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|c:\\users\\krit\\source\\repos\\krit-web_application\\krit-web_application\\controllers\\kritcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|solutionrelative:krit-web_application\\controllers\\kritcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F50427F1-CE04-4414-B7C5-BC84E67134DD}|Krit-Web_Application\\Krit-Web_Application.csproj|c:\\users\\krit\\source\\repos\\krit-web_application\\krit-web_application\\views\\krit\\diary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -86,19 +86,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "KritController.cs",
               "DocumentMoniker": "C:\\Users\\Krit\\source\\repos\\Krit-Web_Application\\Krit-Web_Application\\Controllers\\KritController.cs",
               "RelativeDocumentMoniker": "Krit-Web_Application\\Controllers\\KritController.cs",
               "ToolTip": "C:\\Users\\Krit\\source\\repos\\Krit-Web_Application\\Krit-Web_Application\\Controllers\\KritController.cs",
               "RelativeToolTip": "Krit-Web_Application\\Controllers\\KritController.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAowEMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T17:28:55.146Z"
+              "WhenOpened": "2025-08-03T17:28:55.146Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -126,7 +127,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Krit\\source\\repos\\Krit-Web_Application\\Krit-Web_Application\\Views\\Krit\\Index.cshtml",
               "RelativeDocumentMoniker": "Krit-Web_Application\\Views\\Krit\\Index.cshtml",
@@ -134,12 +135,11 @@
               "RelativeToolTip": "Krit-Web_Application\\Views\\Krit\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAACJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-03T18:00:21.454Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-03T18:00:21.454Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Krit.cs",
               "DocumentMoniker": "C:\\Users\\Krit\\source\\repos\\Krit-Web_Application\\Krit-Web_Application\\Models\\Krit.cs",
               "RelativeDocumentMoniker": "Krit-Web_Application\\Models\\Krit.cs",
@@ -147,12 +147,11 @@
               "RelativeToolTip": "Krit-Web_Application\\Models\\Krit.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-03T18:16:09.564Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-03T18:16:09.564Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Summarize.cshtml",
               "DocumentMoniker": "C:\\Users\\Krit\\source\\repos\\Krit-Web_Application\\Krit-Web_Application\\Views\\Krit\\Summarize.cshtml",
               "RelativeDocumentMoniker": "Krit-Web_Application\\Views\\Krit\\Summarize.cshtml",
@@ -160,8 +159,7 @@
               "RelativeToolTip": "Krit-Web_Application\\Views\\Krit\\Summarize.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-03T18:02:07.712Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-03T18:02:07.712Z"
             },
             {
               "$type": "Document",
@@ -177,7 +175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Krit\\source\\repos\\Krit-Web_Application\\Krit-Web_Application\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Krit-Web_Application\\Views\\Home\\Index.cshtml",
@@ -185,8 +183,7 @@
               "RelativeToolTip": "Krit-Web_Application\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-03T17:06:06.581Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-03T17:06:06.581Z"
             },
             {
               "$type": "Document",
