@@ -1,0 +1,78 @@
+﻿@using Microsoft.AspNetCore.Builder
+
+@model IEnumerable<Krit_Web_Application.Models.Krit>;
+@{
+    ViewData["Title"] = "Index";
+}
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Krit's Personal Application</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+
+        main {
+            padding: 30px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        footer {
+            background-color: #eee;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <h1 class="text-center">Home</h1>
+
+
+
+
+
+    <main>
+        @foreach (var content in Model)
+        {
+            <div>
+                <p> No. : @content.Id</p>
+                <p> Date : @content.Date</p>
+                <p> ... " @content.Content " ...</p>
+                <a class="btn btn-danger" asp-controller="Krit" asp-action="Delete" asp-route-id="@content.Id" onclick="return confirm('Do you want to delete @content.Date or not ?')">delete</a>
+                <hr></hr>
+
+            </div>
+            
+        }
+    </main>
+
+
+
+</body>
+</html>
+
+
